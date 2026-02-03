@@ -1,0 +1,19 @@
+{
+    "name": "gtv/shop-api-client",
+    "description": "REST API client for Shop API",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "ShopApiClient\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "authors": [
+        {
+            "name": "Bartek"
+        }
+    ]
+}
